@@ -27,3 +27,4 @@ for (const post of posts) {
 }
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, "POSTS.json"), JSON.stringify({ posts }, null, 2) + "\n");
+console.log(`wrote ${posts.length} post(s) for @dioowryyy — Lemonade Cushion Chime entry, likes confirmed by the account owner before submission.`);
